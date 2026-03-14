@@ -1,0 +1,5 @@
+{
+  "name": "Recipe Book",
+  "description": "A fully functional web-based Recipe Book application using TheMealDB API.",
+  "requestFramePermissions": []
+}
